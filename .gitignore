@@ -1,0 +1,33 @@
+server.c
+3rdYear/
+
+# Executable files
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Static/Dynamic libraries
+*.a
+*.lib
+*.dll
+*.so
+
+# Debug files
+*.dbg
+
+# Build folders
+build/
+bin/
+
+# VS Code settings
+.vscode/
+
+# ZIP files
+*.zip
+
+# System files
+.DS_Store
+Thumbs.db
